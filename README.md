@@ -1,5 +1,5 @@
 <div align="center">
-  ## The management of the LCE Workshop is now managed by dydymiku_ after the decision of neoapps' retirement of the project for personal reasons. Because this is a fork, it won't appear on Piston.
+## The management of the LCE Workshop is now managed by dydymiku_ after the decision of neoapps' retirement of the project for personal reasons. Because this is a fork, it won't appear on Piston.
   <p>   
   <img width="150" alt="Emerald Workshop" src="https://github.com/user-attachments/assets/ab30c4d9-997b-4439-b9af-4540d28b8dd0" />
   <h1>LCE Emerald Workshop</h1>
